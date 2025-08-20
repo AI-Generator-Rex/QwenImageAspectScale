@@ -1,0 +1,17 @@
+[project]
+name = "QwenImageAspectScale"
+description = "A node to scale an image input to an aspect ratio explicitly mentioned as being supported in the Qwen Image technical paper."
+version = "1.0.0"
+license = {file = "LICENSE"} 
+
+
+[project.urls]
+Repository = "https://github.com/AI-Generator-Rex/QwenImageAspectScale"
+#  Used by Comfy Registry https://registry.comfy.org
+
+[tool.comfy]
+PublisherId = "ai-generator-rex"
+DisplayName = "QwenImageAspectScale"
+Icon = ""
+
+
